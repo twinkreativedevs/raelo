@@ -207,19 +207,26 @@ export default async function Home() {
               Every Month.
             </h1>
             <p className="mt-7 max-w-[560px] text-lg leading-8 text-black/60">
-              Stop worrying about what to post, when to post, and how to stay consistent. Raelo helps plan and
-              create the content your business needs to stay visible online.
+              Done-for-you social media content, planned, designed and written around your business.
+              Get a consistent stream of content without spending your time figuring out what to post next.
             </p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <PrimaryButton href="#packages">
                 Get Started <ArrowRight className="h-4 w-4" />
               </PrimaryButton>
               <a
-                href="#what-raelo-handles"
+                href="#how-it-works"
                 className="inline-flex items-center justify-center gap-2 rounded-full border border-black/15 px-7 py-4 text-sm font-bold transition hover:border-black/40"
               >
-                Explore Services
+                See How It Works
               </a>
+            </div>
+            <div className="mt-7 flex flex-wrap gap-2 text-xs font-bold text-black/55">
+              {['12–40 posts every month', 'Captions included', 'Delivered in your portal'].map((item) => (
+                <span key={item} className="rounded-full bg-[#f6f6f7] px-3 py-2 ring-1 ring-black/[0.06]">
+                  {item}
+                </span>
+              ))}
             </div>
           </div>
           <HeroWorkspace />
@@ -277,63 +284,21 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* 3. THE PROBLEM */}
-      <section className="bg-[#f6f6f7]">
-        <div className="mx-auto max-w-[1280px] px-4 py-20 sm:px-6 lg:px-10 lg:py-28">
-          <div className="grid gap-12 lg:grid-cols-[0.9fr_1.1fr]">
-            <div>
-              <Eyebrow>The problem</Eyebrow>
-              <h2 className="mt-4 text-4xl font-black leading-[1.05] tracking-tight sm:text-5xl">
-                Keeping Up With Social Media Is <span className="text-[#ed1c24]">Exhausting.</span>
-              </h2>
-              <p className="mt-6 max-w-md text-lg leading-8 text-black/60">
-                You work hard to build your business, but staying active online can become another full-time
-                responsibility.
-              </p>
-              <p className="mt-3 max-w-md text-lg leading-8 text-black/60">
-                You need fresh ideas, quality content, consistent posting, and time to actually manage it all.
-              </p>
-            </div>
-            <ol className="divide-y divide-black/10 border-y border-black/10">
-              {PROBLEMS.map((p, i) => (
-                <li key={p.title} className="grid grid-cols-[3.5rem_1fr] items-baseline gap-4 py-6 sm:grid-cols-[4.5rem_1fr]">
-                  <span className="text-3xl font-black text-[#ed1c24] sm:text-4xl">{String(i + 1).padStart(2, "0")}</span>
-                  <div>
-                    <h3 className="text-xl font-black sm:text-2xl">{p.title}</h3>
-                    <p className="mt-1 leading-7 text-black/60">{p.text}</p>
-                  </div>
-                </li>
-              ))}
-            </ol>
-          </div>
-
-          <div className="mt-14 grid gap-4 rounded-3xl bg-white p-7 sm:p-10 lg:grid-cols-[1fr_1fr] lg:items-center">
-            <h3 className="text-2xl font-black leading-tight tracking-tight sm:text-3xl">
-              Your Content Should Do More Than Fill Your Feed.
-            </h3>
-            <p className="text-lg leading-8 text-black/60">
-              Your social media should communicate what you do, build trust, and give people a reason to pay
-              attention to your brand.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* 4. THE SOLUTION */}
+      {/* 3. WHAT YOU GET */}
       <section className="px-4 py-20 sm:px-6 lg:px-10 lg:py-28">
         <div className="mx-auto max-w-[1280px] overflow-hidden rounded-[2rem] bg-[#080d16] p-6 text-white sm:p-10 lg:p-16">
           <div className="grid gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
             <div>
-              <Eyebrow>The solution</Eyebrow>
+              <Eyebrow>What you get every month</Eyebrow>
               <h2 className="mt-4 text-4xl font-black leading-[1.05] tracking-tight sm:text-5xl">
-                We Handle the Content. <span className="text-[#ed1c24]">You Handle the Business.</span>
+                Your Content. <span className="text-[#ed1c24]">Planned, Designed &amp; Ready.</span>
               </h2>
               <p className="mt-6 text-lg leading-8 text-white/70">
-                Raelo takes the content work off your plate, from planning and ideas to designs, captions, and
-                ready-to-use content.
+                Raelo takes the recurring content work off your plate — from ideas and planning to branded designs,
+                captions and delivery.
               </p>
               <p className="mt-3 text-lg leading-8 text-white/70">
-                You get a consistent social media presence without having to manage every post yourself.
+                You know what is coming, what it says, and where to get it. No blank screens. No last-minute posting.
               </p>
             </div>
             <HandledVisual />
@@ -349,7 +314,7 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* 5. WHAT RAELO HANDLES */}
+      {/* 4. WHAT RAELO HANDLES */}
       <section id="what-raelo-handles" className="scroll-mt-20">
         <div className="mx-auto grid max-w-[1280px] gap-12 px-4 pb-20 sm:px-6 lg:grid-cols-[0.85fr_1.15fr] lg:px-10 lg:pb-28">
           <div className="lg:sticky lg:top-28 lg:self-start">
@@ -391,7 +356,7 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* 6. CONTENT SHOWCASE */}
+      {/* 5. CONTENT SHOWCASE */}
       <section id="work" className="scroll-mt-20 bg-[#080d16] text-white">
         <div className="mx-auto max-w-[1280px] px-4 py-20 sm:px-6 lg:px-10 lg:py-28">
           <div className="grid gap-6 lg:grid-cols-2 lg:items-end">
@@ -443,7 +408,7 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* 7. HOW IT WORKS */}
+      {/* 6. HOW IT WORKS */}
       <section id="how-it-works" className="scroll-mt-20">
         <div className="mx-auto max-w-[1280px] px-4 py-20 sm:px-6 lg:px-10 lg:py-28">
           <div className="mx-auto max-w-2xl text-center">
@@ -473,7 +438,7 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* 8. WHO IT'S FOR */}
+      {/* 7. WHO IT'S FOR */}
       <section className="bg-[#f6f6f7]">
         <div className="mx-auto max-w-[1280px] px-4 py-20 sm:px-6 lg:px-10 lg:py-28">
           <div className="max-w-2xl">
@@ -496,7 +461,7 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* 9. WHY RAELO */}
+      {/* 8. WHY RAELO */}
       <section className="bg-[#ed1c24] text-white">
         <div className="mx-auto grid max-w-[1280px] gap-12 px-4 py-20 sm:px-6 lg:grid-cols-[0.8fr_1.2fr] lg:px-10 lg:py-28">
           <div>
@@ -516,7 +481,7 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* 10. PACKAGES */}
+      {/* 9. PACKAGES */}
       <section id="packages" className="scroll-mt-20 bg-[#f6f6f7]">
         <div className="mx-auto max-w-[1280px] px-4 py-20 sm:px-6 lg:px-10 lg:py-28">
           <div className="mx-auto max-w-3xl text-center">
@@ -558,19 +523,18 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* 11. WORK (no testimonials yet, so the examples are the proof) */}
+      {/* 10. OUR WORK */}
       <section id="examples" className="scroll-mt-20">
         <div className="mx-auto max-w-[1280px] px-4 py-20 sm:px-6 lg:px-10 lg:py-28">
           <div className="grid gap-6 lg:grid-cols-2 lg:items-end">
             <div>
               <Eyebrow>Our work</Eyebrow>
               <h2 className="mt-4 text-4xl font-black leading-[1.05] tracking-tight sm:text-5xl">
-                Content That Looks Like <span className="text-[#ed1c24]">Your Brand.</span>
+                Content Built to Look Like <span className="text-[#ed1c24]">Your Brand.</span>
               </h2>
             </div>
             <p className="text-lg leading-8 text-black/60 lg:max-w-md lg:justify-self-end">
-              The same message, planned, designed and written with a purpose. This is the difference when your
-              content is handled properly.
+              See how a single idea can become clear, branded content across the formats your business needs.
             </p>
           </div>
           <div className="mt-12">
@@ -579,7 +543,7 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* 12. FAQ */}
+      {/* 11. FAQ */}
       <section id="faq" className="scroll-mt-20 bg-[#f6f6f7]">
         <div className="mx-auto grid max-w-[1280px] gap-12 px-4 py-20 sm:px-6 lg:grid-cols-[0.8fr_1.2fr] lg:px-10 lg:py-28">
           <div>
@@ -608,7 +572,7 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* 13. FINAL CTA */}
+      {/* 12. FINAL CTA */}
       <section className="px-4 py-20 sm:px-6 lg:px-10 lg:py-28">
         <div className="relative mx-auto max-w-[1280px] overflow-hidden rounded-[2.5rem] bg-[#ed1c24] px-6 py-16 text-center text-white sm:px-12 lg:py-24">
           <span aria-hidden className="absolute -left-24 -top-24 hidden h-72 w-72 rounded-full bg-[#080d16] lg:block" />
@@ -618,8 +582,8 @@ export default async function Home() {
               You Have a Business to Run. <span className="text-[#080d16]">Let Raelo Handle the Content.</span>
             </h2>
             <p className="mx-auto mt-6 max-w-xl text-lg leading-8 text-white/85">
-              Stop worrying about what to post, when to post, and how to stay consistent. We&apos;ve got your
-              content covered.
+              Get your next month of social media content planned, designed and ready to use — without doing it all
+              yourself.
             </p>
             <div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row">
               <a href="#packages" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#080d16] px-8 py-4 text-sm font-bold text-white transition hover:bg-black">
